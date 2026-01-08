@@ -1,0 +1,53 @@
+.branches {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #815454;
+   
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .branch {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #6a6b6b;
+  }
+  
+  .branch h3 {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .branch p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .branch a {
+    text-decoration: none;
+    color: #337ab7;
+  }
+  
+  .branch a:hover {
+    color: #23527c;
+  }
+  
+  .back-to-top a {
+    position: relative;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    font-size: 16px;
+    display: inline-block;
+  }
+  
+  .back-to-top a::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-left: 20px solid #333;
+  }  

@@ -1,0 +1,21 @@
+<!-- admin.html -->
+<h1>Admin Panel</h1>
+<h2>Bookings</h2>
+<table id="bookings-table">
+  <thead><tr><th>Name</th><th>Phone</th><th>Chicks</th><th>Total</th></tr></thead>
+  <tbody id="bookings-body"></tbody>
+</table>
+
+<script>
+  fetch('http://localhost:3000/api/admin/bookings')
+    .then(res => res.json())
+    .then(bookings => {
+      const tbody = document.getElementById('bookings-body');
+      bookings.forEach(b => {
+        tbody.innerHTML += `<tr><td>${b.name}</td><td>${b.phone}</td><td>${b.quantity}</td><td>${b.total}</td></tr>`;
+      });
+    });
+</script>
+
+<button id="book-btn">Book Chicks Now</button>
+

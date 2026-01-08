@@ -1,0 +1,222 @@
+.logo img {
+    width: 70px; /* adjust the width to your liking */
+    height: auto; /* keep the aspect ratio */
+}
+
+
+.about-us{
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.services{
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.services  h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.services ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.services li {
+    margin-bottom: 10px;
+}
+
+
+.contacts {
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contacts h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Tablet layout */
+@media (min-width: 768px) and (max-width: 1023px){
+    .navbar{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+.hero{
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}
+
+
+/* Mobile layout*/
+@media (max-width: 767px) {
+  .navbar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+.hero {
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+}
+
+
+
+h1{
+   color: #1a7959;
+   text-align: center;
+   border-radius: 10;
+}
+h2 {
+  font-size: 1rem; /* adjust size (default is ~2rem) */
+}
+
+
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing:border-box;
+}
+
+h2 {
+  margin-top: 40px; /* adds space above h2 */
+  color: #63dd11; 
+}
+
+
+a img {
+  width: 300px;
+  border: 2px solid #ddd;
+  transition: transform 0.2s;
+}
+a img:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+.chick-booking-container {
+  max-width: 50px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  background: #a01a1a;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.chick-image {
+  margin: 20px 0;
+}
+.chick-img {
+  width: 20px;
+  height: 20px;
+ 
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.chick-img:hover {
+  transform: scale(1.05);
+}
+.form-group {
+  margin: 15px 0;
+  text-align: left;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+input:focus {
+  border: 1px solid #4CAF50;
+  outline: none;
+}
+.total {
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #4CAF50;
+}
+.book-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.book-btn:hover {
+  background: #45a049;
+}
+
+
+.chick-booking-container {
+  background: #F7F9FC !important;
+  /* rest of the styles */
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #4CAF50;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 10px;
+}
+
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.img-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+.img-btn img {
+  width: 300px;
+  height: 280px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+.img-btn:hover img {
+  transform: scale(1.05);
+}
+
+
+
